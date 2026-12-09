@@ -1,6 +1,6 @@
-# ML-TP | Trabajo Integrador de Aprendizaje Automático
+# ML-TP | Trabajo Integrador de Aprendizaje de Máquina
 
-Trabajo integrador para la materia **Aprendizaje Automático**, de la carrera de **Especialización en Inteligencia Artificial (CEIA)** de la **Universidad de Buenos Aires (UBA)**.
+Trabajo integrador para la materia **Aprendizaje de Máquina**, de la carrera de **Especialización en Inteligencia Artificial (CEIA)** de la **Universidad de Buenos Aires (UBA)**.
 
 ## Dataset
 
